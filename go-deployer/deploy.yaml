@@ -1,0 +1,6 @@
+repoURL: https://github.com/Bidhanbst/httpserver.git
+branch: main
+imageName: bidhanbst/httpserver
+imageTag: v1.0.0
+namespace: default
+deployment: httpserver

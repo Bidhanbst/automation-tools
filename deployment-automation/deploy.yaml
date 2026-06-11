@@ -1,0 +1,11 @@
+repoURL: https://github.com/Bidhanbst/httpserver.git
+branch: main
+imageName: bidhanbst/httpserver
+imageTag: v1.0.0
+namespace: default
+deployment: httpserver
+deploymentName: httpserver
+serverIP: 192.168.1.100
+hostName: bidhan
+password: 12345678
+username: bidhan
